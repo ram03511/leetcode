@@ -154,6 +154,7 @@
 | [2956-find-common-elements-between-two-arrays](https://github.com/ram03511/leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/ram03511/leetcode/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/ram03511/leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ram03511/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/ram03511/leetcode/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/ram03511/leetcode/tree/master/3731-find-missing-elements) |
 | [3866-first-unique-even-element](https://github.com/ram03511/leetcode/tree/master/3866-first-unique-even-element) |
@@ -238,6 +239,7 @@
 | [3174-clear-digits](https://github.com/ram03511/leetcode/tree/master/3174-clear-digits) |
 | [3280-convert-date-to-binary](https://github.com/ram03511/leetcode/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/ram03511/leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ram03511/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ram03511/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/ram03511/leetcode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ram03511/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -264,6 +266,7 @@
 | [2351-first-letter-to-appear-twice](https://github.com/ram03511/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ram03511/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3467-transform-array-by-parity](https://github.com/ram03511/leetcode/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ram03511/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3866-first-unique-even-element](https://github.com/ram03511/leetcode/tree/master/3866-first-unique-even-element) |
 ## Sorting
 |  |
@@ -285,6 +288,7 @@
 | [2974-minimum-number-game](https://github.com/ram03511/leetcode/tree/master/2974-minimum-number-game) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/ram03511/leetcode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/ram03511/leetcode/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ram03511/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/ram03511/leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ram03511/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
@@ -411,6 +415,7 @@
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/ram03511/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ram03511/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/ram03511/leetcode/tree/master/2600-k-items-with-the-maximum-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ram03511/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ram03511/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
